@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>30 2K Glassmorphism &amp; Bento 3D UI Icons — Free CC0 Pack | aiboom.ai</title>
+  <meta name="description" content="30 cohesive Apple VisionOS & Linear-grade 2K frosted glassmorphism 3D UI icons. Transparent RGBA PNG (1024/512/256px) + ultra-light WebP (512/256px). 100% CC0 Public Domain." />
+  <meta property="og:title" content="30 2K Glassmorphism & Bento 3D UI Icons (CC0 Free Pack)" />
+  <meta property="og:description" content="150 transparent PNG & WebP files across 5 SaaS categories. Zero-halo Dark & Light bento ready. Made with aiboom.ai." />
+  <meta property="og:image" content="cover_1920x1080.png" />
+  <style>
+    :root {
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+      --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-pill: 999px;
+      --accent-cyan: #38bdf8;
+      --accent-indigo: #6366f1;
+      --accent-violet: #a855f7;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #070b14;
+      --bg-elev: rgba(15, 23, 42, 0.72);
+      --bg-card: rgba(15, 23, 42, 0.78);
+      --bg-card-hover: rgba(22, 33, 58, 0.92);
+      --bg-stage: #0b0f1a;
+      --bg-control: rgba(15, 23, 42, 0.85);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(125, 211, 252, 0.36);
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-subtle: #64748b;
+      --shadow-card: 0 14px 36px rgba(2, 6, 23, 0.45);
+      --glow-1: rgba(56, 189, 248, 0.16);
+      --glow-2: rgba(99, 102, 241, 0.18);
+      --code-bg: #090e1c;
+    }
+
+    html[data-theme="light"] {
+      --bg: #f3f7fd;
+      --bg-elev: rgba(255, 255, 255, 0.82);
+      --bg-card: rgba(255, 255, 255, 0.92);
+      --bg-card-hover: #ffffff;
+      --bg-stage: #f8fafc;
+      --bg-control: rgba(255, 255, 255, 0.95);
+      --border: rgba(15, 23, 42, 0.1);
+      --border-strong: rgba(79, 70, 229, 0.36);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --shadow-card: 0 10px 30px rgba(30, 58, 138, 0.08);
+      --glow-1: rgba(56, 189, 248, 0.12);
+      --glow-2: rgba(99, 102, 241, 0.1);
+      --code-bg: #eef2ff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      transition: background 0.25s ease, color 0.25s ease;
+      background-image:
+        radial-gradient(900px 500px at 15% -5%, var(--glow-1), transparent 65%),
+        radial-gradient(850px 480px at 88% 0%, var(--glow-2), transparent 65%);
+      background-attachment: fixed;
+    }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: var(--bg-elev);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+    }
+    .brand-title {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+    .brand-badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #0284c7;
+    }
+    html[data-theme="dark"] .brand-badge { color: #7dd3fc; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--bg-control);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .btn:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 6px 20px rgba(99, 102, 241, 0.32);
+    }
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      border-color: transparent;
+    }
+
+    /* Segmented theme toggle */
+    .seg {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-control);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+    .seg button {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .seg button.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(99, 102, 241, 0.28));
+      color: var(--text);
+      box-shadow: inset 0 0 0 1px var(--border-strong);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 44px 0 28px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4.2vw, 50px);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      max-width: 920px;
+      margin: 0 auto 14px;
+    }
+    .hero h1 .grad {
+      background: linear-gradient(135deg, #38bdf8 0%, #6366f1 55%, #a855f7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p.lead {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 780px;
+      margin: 0 auto 22px;
+    }
+    .offer-banner {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 10px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      box-shadow: var(--shadow-card);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      max-width: 960px;
+    }
+    .offer-banner strong { color: var(--text); }
+    .offer-banner a {
+      color: #0284c7;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    html[data-theme="dark"] .offer-banner a { color: #7dd3fc; }
+    .offer-banner a:hover { text-decoration: underline; }
+
+    .stats-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .stat-pill {
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .stat-pill b { color: var(--text); }
+
+    /* Controls Bar */
+    .controls {
+      margin: 26px 0 22px;
+      padding: 16px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .controls-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 280px;
+      max-width: 440px;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 10px 38px 10px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--bg-stage);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.18s;
+    }
+    .search-wrap input:focus { border-color: var(--accent-cyan); }
+    .search-kbd {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+    .controls-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .control-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-subtle);
+    }
+
+    .cat-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .cat-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .cat-btn:hover { color: var(--text); border-color: var(--border-strong); }
+    .cat-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(99, 102, 241, 0.24));
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    /* Icon Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(238px, 1fr));
+      gap: 18px;
+      padding-bottom: 56px;
+    }
+
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+
+    .stage {
+      position: relative;
+      height: 196px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-stage);
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .stage.checker {
+      background-color: #161b28;
+      background-image:
+        linear-gradient(45deg, #22293c 25%, transparent 25%),
+        linear-gradient(-45deg, #22293c 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #22293c 75%),
+        linear-gradient(-45deg, transparent 75%, #22293c 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    }
+    .stage::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.16), transparent 70%);
+      pointer-events: none;
+    }
+    .stage img {
+      position: relative;
+      z-index: 1;
+      object-fit: contain;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .card:hover .stage img {
+      transform: scale(1.07);
+    }
+    .idx-chip {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-subtle);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+    }
+    .size-chip {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-subtle);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: var(--radius-pill);
+    }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .card-sub {
+      font-size: 11.5px;
+      font-family: var(--font-mono);
+      color: var(--text-subtle);
+      margin-top: 2px;
+      word-break: break-all;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-top: auto;
+    }
+    .act {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 7px 8px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-stage);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .act:hover {
+      border-color: var(--border-strong);
+      background: rgba(56, 189, 248, 0.12);
+    }
+    .act.dl {
+      grid-column: span 2;
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      background: transparent;
+      border-style: dashed;
+    }
+    .dl-links {
+      display: flex;
+      gap: 8px;
+    }
+    .dl-links a {
+      color: #0284c7;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    html[data-theme="dark"] .dl-links a { color: #7dd3fc; }
+    .dl-links a:hover { text-decoration: underline; }
+
+    /* Modal Inspector */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 780px;
+      max-height: 92vh;
+      overflow-y: auto;
+      border-radius: 26px;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+      padding: 24px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .modal-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 620px) {
+      .modal-split { grid-template-columns: 1fr; }
+    }
+    .preview-box {
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid var(--border);
+    }
+    .preview-box.dark-box { background: #070b14; color: #cbd5e1; }
+    .preview-box.light-box { background: #f8fafc; color: #334155; }
+    .preview-box img { width: 170px; height: 170px; object-fit: contain; }
+    .preview-box span { font-size: 11px; font-family: var(--font-mono); opacity: 0.8; }
+
+    .snippet-block {
+      margin-top: 12px;
+    }
+    .snippet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    pre.code {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .dl-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 12px 32px rgba(2, 6, 23, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+    footer a { color: #0284c7; text-decoration: none; font-weight: 600; }
+    html[data-theme="dark"] footer a { color: #7dd3fc; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#">
+        <img src="icons/webp-256/01_AI_And_Creative/ai_sparkle_star.webp" alt="Glass 3D Icons" />
+        <span class="brand-title">Glass 3D UI Icons</span>
+        <span class="brand-badge">CC0 · 30 × 2K</span>
+      </a>
+      <div class="nav-actions">
+        <div class="seg" role="group" aria-label="Surface Theme">
+          <button id="btnDark" class="active" onclick="setTheme('dark')">Dark</button>
+          <button id="btnLight" onclick="setTheme('light')">Light</button>
+          <button id="btnChecker" onclick="toggleChecker()">Alpha Grid</button>
+        </div>
+        <a class="btn" href="https://github.com/tenlyra-ai/aiboom-glass-3d-icons-cc0" target="_blank" rel="noopener">GitHub Repo</a>
+        <a class="btn btn-primary" href="https://github.com/tenlyra-ai/aiboom-glass-3d-icons-cc0/releases/tag/v1.0.0" target="_blank" rel="noopener">Download ZIPs (v1.0.0)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>30 2K <span class="grad">Glassmorphism &amp; Bento</span> 3D UI Icons</h1>
+      <p class="lead">
+        Apple VisionOS &amp; Linear-grade translucent frosted glass 3D icons across 5 SaaS categories.
+        Color-decontaminated transparent RGBA edges — zero white halo on Dark Mode, crisp refraction on Light Mode.
+      </p>
+      <div class="offer-banner">
+        <span>
+          Free CC0 pack made with <a href="https://aiboom.ai" target="_blank" rel="noopener">aiboom.ai</a> —
+          generate your own custom 2K 3D glass UI icons for <strong>$0.085</strong> via REST API v1 &amp; MCP
+          (<strong>$9/mo Wholesale Club</strong> — 60–80% cheaper than Higgsfield &amp; Runway, 100% auto-refund, 45 free credits).
+        </span>
+      </div>
+      <div class="stats-row" id="statsRow">
+        <div class="stat-pill"><b>30</b> Cohesive 3D Icons</div>
+        <div class="stat-pill"><b>150</b> Ready Files (PNG + WebP)</div>
+        <div class="stat-pill"><b>1024 · 512 · 256px</b> Multi-Size</div>
+        <div class="stat-pill"><b>CC0-1.0</b> Free Commercial Use</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="controls-top">
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="Search icons (e.g. sparkle, cloud, lock, stripe, rocket)..." />
+          <span class="search-kbd">/</span>
+        </div>
+        <div class="controls-right">
+          <span class="control-label">Preview:</span>
+          <div class="seg" id="sizeSeg">
+            <button onclick="setPreviewSize(72, this)">72px</button>
+            <button onclick="setPreviewSize(112, this)">112px</button>
+            <button class="active" onclick="setPreviewSize(148, this)">148px</button>
+          </div>
+          <span class="control-label">Copy Paths:</span>
+          <div class="seg" id="pathSeg">
+            <button class="active" onclick="setPathMode('local', this)">/icons/...</button>
+            <button onclick="setPathMode('cdn', this)">GitHub CDN</button>
+          </div>
+        </div>
+      </div>
+      <div class="cat-bar" id="catBar"></div>
+    </section>
+
+    <section class="grid" id="iconGrid" aria-live="polite"></section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this) closeModal()">
+    <div class="modal" role="dialog" aria-modal="true" id="modalContent"></div>
+  </div>
+
+  <div class="toast" id="toast">Copied to clipboard</div>
+
+  <footer>
+    <div class="container">
+      <p>
+        <strong>CC0 1.0 Public Domain</strong> — Free for SaaS, Next.js, Tailwind, Framer, Webflow, Figma &amp; commercial products without attribution.
+      </p>
+      <p style="margin-top:8px;">
+        Free CC0 pack made with <a href="https://aiboom.ai" target="_blank" rel="noopener">aiboom.ai</a> — generate your own custom 2K 3D glass UI icons for $0.085 via REST API v1 &amp; MCP ($9/mo Wholesale Club — 60–80% cheaper than Higgsfield &amp; Runway, 100% auto-refund, 45 free credits).
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const CDN_BASE = "https://tenlyra-ai.github.io/aiboom-glass-3d-icons-cc0/icons";
+    const FALLBACK_CATEGORIES = [
+      { id: "01_AI_And_Creative", label: "AI & Creative" },
+      { id: "02_Cloud_And_Dev", label: "Cloud & Dev" },
+      { id: "03_Security_And_Auth", label: "Security & Auth" },
+      { id: "04_Finance_And_Growth", label: "Finance & Growth" },
+      { id: "05_Communication_And_UI", label: "Communication & UI" },
+    ];
+    const FALLBACK_ICONS = [
+      { index: 1, category: "01_AI_And_Creative", category_label: "AI & Creative", slug: "ai_sparkle_star", name: "AI Sparkle Star", tags: ["ai","magic","sparkle","generate","copilot"] },
+      { index: 2, category: "01_AI_And_Creative", category_label: "AI & Creative", slug: "video_play_prism", name: "Video Play Prism", tags: ["video","play","media","stream","demo"] },
+      { index: 3, category: "01_AI_And_Creative", category_label: "AI & Creative", slug: "magic_wand", name: "Magic Wand", tags: ["magic","wand","autofill","enhance","ai"] },
+      { index: 4, category: "01_AI_And_Creative", category_label: "AI & Creative", slug: "audio_waveform_orb", name: "Audio Waveform Orb", tags: ["audio","voice","music","podcast","waveform"] },
+      { index: 5, category: "01_AI_And_Creative", category_label: "AI & Creative", slug: "image_palette_frame", name: "Image Palette Frame", tags: ["image","photo","gallery","design","canvas"] },
+      { index: 6, category: "01_AI_And_Creative", category_label: "AI & Creative", slug: "robot_brain_cube", name: "Robot Brain Cube", tags: ["ai","brain","model","llm","neural"] },
+      { index: 7, category: "02_Cloud_And_Dev", category_label: "Cloud & Dev", slug: "cloud_upload_node", name: "Cloud Upload Node", tags: ["cloud","upload","deploy","storage","sync"] },
+      { index: 8, category: "02_Cloud_And_Dev", category_label: "Cloud & Dev", slug: "code_brackets_prism", name: "Code Brackets Prism", tags: ["code","dev","sdk","html","react"] },
+      { index: 9, category: "02_Cloud_And_Dev", category_label: "Cloud & Dev", slug: "terminal_window", name: "Terminal Window", tags: ["terminal","cli","console","shell","devtools"] },
+      { index: 10, category: "02_Cloud_And_Dev", category_label: "Cloud & Dev", slug: "api_plug_lightning", name: "API Plug Lightning", tags: ["api","webhook","fast","realtime","lightning"] },
+      { index: 11, category: "02_Cloud_And_Dev", category_label: "Cloud & Dev", slug: "database_cylinder_stack", name: "Database Cylinder Stack", tags: ["database","sql","storage","postgres","data"] },
+      { index: 12, category: "02_Cloud_And_Dev", category_label: "Cloud & Dev", slug: "rocket_launch", name: "Rocket Launch", tags: ["rocket","launch","deploy","startup","ship"] },
+      { index: 13, category: "03_Security_And_Auth", category_label: "Security & Auth", slug: "shield_checkmark", name: "Shield Checkmark", tags: ["security","shield","protected","soc2","trust"] },
+      { index: 14, category: "03_Security_And_Auth", category_label: "Security & Auth", slug: "padlock_key", name: "Padlock Key", tags: ["lock","auth","privacy","encrypted","vault"] },
+      { index: 15, category: "03_Security_And_Auth", category_label: "Security & Auth", slug: "fingerprint_biometric_disc", name: "Fingerprint Biometric Disc", tags: ["fingerprint","passkey","biometric","sso","identity"] },
+      { index: 16, category: "03_Security_And_Auth", category_label: "Security & Auth", slug: "keycard_pass", name: "Keycard Pass", tags: ["keycard","access","token","rbac","badge"] },
+      { index: 17, category: "03_Security_And_Auth", category_label: "Security & Auth", slug: "radar_eye_scan", name: "Radar Eye Scan", tags: ["monitor","scan","observability","audit","vision"] },
+      { index: 18, category: "03_Security_And_Auth", category_label: "Security & Auth", slug: "verified_badge_star", name: "Verified Badge Star", tags: ["verified","badge","approved","compliance","pro"] },
+      { index: 19, category: "04_Finance_And_Growth", category_label: "Finance & Growth", slug: "credit_card_glass", name: "Credit Card Glass", tags: ["billing","payment","stripe","checkout","card"] },
+      { index: 20, category: "04_Finance_And_Growth", category_label: "Finance & Growth", slug: "growth_bar_chart_arrow", name: "Growth Bar Chart Arrow", tags: ["analytics","growth","revenue","metrics","chart"] },
+      { index: 21, category: "04_Finance_And_Growth", category_label: "Finance & Growth", slug: "coin_stack_gem", name: "Coin Stack Gem", tags: ["credits","pricing","tokens","rewards","value"] },
+      { index: 22, category: "04_Finance_And_Growth", category_label: "Finance & Growth", slug: "wallet_vault", name: "Wallet Vault", tags: ["wallet","payout","treasury","fintech","balance"] },
+      { index: 23, category: "04_Finance_And_Growth", category_label: "Finance & Growth", slug: "trophy_cup", name: "Trophy Cup", tags: ["award","milestone","leaderboard","winner","enterprise"] },
+      { index: 24, category: "04_Finance_And_Growth", category_label: "Finance & Growth", slug: "target_bullseye", name: "Target Bullseye", tags: ["goal","conversion","precision","okr","target"] },
+      { index: 25, category: "05_Communication_And_UI", category_label: "Communication & UI", slug: "chat_bubble", name: "Chat Bubble", tags: ["chat","support","messaging","assistant","comment"] },
+      { index: 26, category: "05_Communication_And_UI", category_label: "Communication & UI", slug: "paper_plane_send", name: "Paper Plane Send", tags: ["send","email","campaign","dispatch","share"] },
+      { index: 27, category: "05_Communication_And_UI", category_label: "Communication & UI", slug: "notification_bell", name: "Notification Bell", tags: ["alert","notification","bell","inbox","updates"] },
+      { index: 28, category: "05_Communication_And_UI", category_label: "Communication & UI", slug: "calendar_grid", name: "Calendar Grid", tags: ["calendar","schedule","booking","events","roadmap"] },
+      { index: 29, category: "05_Communication_And_UI", category_label: "Communication & UI", slug: "gear_settings_cog", name: "Gear Settings Cog", tags: ["settings","config","preferences","automation","engine"] },
+      { index: 30, category: "05_Communication_And_UI", category_label: "Communication & UI", slug: "global_network_globe", name: "Global Network Globe", tags: ["globe","cdn","edge","global","network"] },
+    ];
+
+    let state = {
+      categories: FALLBACK_CATEGORIES,
+      icons: FALLBACK_ICONS,
+      activeCat: "all",
+      query: "",
+      previewSize: 148,
+      pathMode: "local",
+      checker: false,
+    };
+
+    function getBase() {
+      return state.pathMode === "cdn" ? CDN_BASE : "/icons";
+    }
+
+    function htmlSnippet(item) {
+      const b = getBase();
+      return `<picture>\n  <source srcset="${b}/webp-512/${item.category}/${item.slug}.webp" type="image/webp" />\n  <img src="${b}/png-512/${item.category}/${item.slug}.png" alt="${item.name}" width="64" height="64" loading="lazy" decoding="async" />\n</picture>`;
+    }
+
+    function jsxSnippet(item) {
+      const b = getBase();
+      return `<img\n  src="${b}/webp-512/${item.category}/${item.slug}.webp"\n  alt="${item.name}"\n  width={64}\n  height={64}\n  loading="lazy"\n  className="h-16 w-16 object-contain"\n/>`;
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.remove("show"), 1900);
+    }
+
+    async function copyText(txt, label) {
+      try {
+        await navigator.clipboard.writeText(txt);
+        showToast(label + " copied!");
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = txt;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+        showToast(label + " copied!");
+      }
+    }
+
+    function setTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.getElementById("btnDark").classList.toggle("active", theme === "dark");
+      document.getElementById("btnLight").classList.toggle("active", theme === "light");
+    }
+
+    function toggleChecker() {
+      state.checker = !state.checker;
+      document.getElementById("btnChecker").classList.toggle("active", state.checker);
+      renderGrid();
+    }
+
+    function setPreviewSize(px, btn) {
+      state.previewSize = px;
+      document.querySelectorAll("#sizeSeg button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderGrid();
+    }
+
+    function setPathMode(mode, btn) {
+      state.pathMode = mode;
+      document.querySelectorAll("#pathSeg button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function renderCategories() {
+      const bar = document.getElementById("catBar");
+      const allBtn = `<button class="cat-btn ${state.activeCat === "all" ? "active" : ""}" onclick="selectCat('all')">All (${state.icons.length})</button>`;
+      const catBtns = state.categories.map(c => {
+        const count = state.icons.filter(i => i.category === c.id).length;
+        return `<button class="cat-btn ${state.activeCat === c.id ? "active" : ""}" onclick="selectCat('${c.id}')">${c.label} (${count})</button>`;
+      }).join("");
+      bar.innerHTML = allBtn + catBtns;
+    }
+
+    function selectCat(cat) {
+      state.activeCat = cat;
+      renderCategories();
+      renderGrid();
+    }
+
+    function renderGrid() {
+      const q = state.query.trim().toLowerCase();
+      const filtered = state.icons.filter(item => {
+        if (state.activeCat !== "all" && item.category !== state.activeCat) return false;
+        if (!q) return true;
+        const hay = `${item.name} ${item.slug} ${item.category_label} ${(item.tags || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      const grid = document.getElementById("iconGrid");
+      if (!filtered.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:56px 16px;color:var(--text-muted)">No icons match "<b>${q}</b>". Try <code>sparkle</code>, <code>cloud</code>, <code>lock</code>, or <code>chart</code>.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const webp512 = `icons/webp-512/${item.category}/${item.slug}.webp`;
+        const png1024 = `icons/png-1024/${item.category}/${item.slug}.png`;
+        const png512 = `icons/png-512/${item.category}/${item.slug}.png`;
+        const webpKb = item.files && item.files["webp-512"] ? `${item.files["webp-512"].kb} KB` : "WebP";
+        return `
+          <article class="card">
+            <div class="stage ${state.checker ? "checker" : ""}" onclick="openModal('${item.slug}')" title="Inspect Dark/Light & Code">
+              <span class="idx-chip">#${String(item.index).padStart(2, "0")}</span>
+              <span class="size-chip">${webpKb}</span>
+              <img src="${webp512}" alt="${item.name}" style="width:${state.previewSize}px;height:${state.previewSize}px" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div>
+                <div class="card-title">${item.name}</div>
+                <div class="card-sub">${item.slug}</div>
+              </div>
+              <div class="card-actions">
+                <button class="act" onclick="copyIcon('${item.slug}','html')">Copy &lt;img&gt;</button>
+                <button class="act" onclick="copyIcon('${item.slug}','jsx')">Copy JSX</button>
+                <div class="act dl">
+                  <span>Download</span>
+                  <span class="dl-links">
+                    <a href="${webp512}" download="${item.slug}-512.webp">WebP</a>
+                    <a href="${png512}" download="${item.slug}-512.png">512</a>
+                    <a href="${png1024}" download="${item.slug}-1024.png">1024</a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function copyIcon(slug, kind) {
+      const item = state.icons.find(i => i.slug === slug);
+      if (!item) return;
+      if (kind === "html") copyText(htmlSnippet(item), `${item.name} HTML`);
+      else copyText(jsxSnippet(item), `${item.name} React JSX`);
+    }
+
+    function openModal(slug) {
+      const item = state.icons.find(i => i.slug === slug);
+      if (!item) return;
+      const w512 = `icons/webp-512/${item.category}/${item.slug}.webp`;
+      const w256 = `icons/webp-256/${item.category}/${item.slug}.webp`;
+      const p1024 = `icons/png-1024/${item.category}/${item.slug}.png`;
+      const p512 = `icons/png-512/${item.category}/${item.slug}.png`;
+      const p256 = `icons/png-256/${item.category}/${item.slug}.png`;
+
+      const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      const hCode = htmlSnippet(item);
+      const jCode = jsxSnippet(item);
+
+      document.getElementById("modalContent").innerHTML = `
+        <div class="modal-head">
+          <div>
+            <div style="font-size:12px;font-family:var(--font-mono);color:var(--text-subtle)">#${String(item.index).padStart(2,"0")} · ${item.category_label}</div>
+            <h2 style="font-size:24px;font-weight:800;letter-spacing:-0.02em;margin-top:2px">${item.name}</h2>
+          </div>
+          <button class="btn" onclick="closeModal()">Close ✕</button>
+        </div>
+        <div class="modal-split">
+          <div class="preview-box dark-box">
+            <img src="${w512}" alt="${item.name} on dark" />
+            <span>Dark Obsidian (#070B14) · Zero Halo</span>
+          </div>
+          <div class="preview-box light-box">
+            <img src="${w512}" alt="${item.name} on light" />
+            <span>Light Pearl (#F8FAFC) · Crisp Edge</span>
+          </div>
+        </div>
+        <div class="snippet-block">
+          <div class="snippet-head">
+            <span>HTML &lt;picture&gt; (WebP-first + PNG fallback)</span>
+            <button class="btn" style="padding:4px 10px;font-size:11.5px" onclick="copyIcon('${item.slug}','html')">Copy HTML</button>
+          </div>
+          <pre class="code">${esc(hCode)}</pre>
+        </div>
+        <div class="snippet-block">
+          <div class="snippet-head">
+            <span>React / Next.js + Tailwind JSX</span>
+            <button class="btn" style="padding:4px 10px;font-size:11.5px" onclick="copyIcon('${item.slug}','jsx')">Copy JSX</button>
+          </div>
+          <pre class="code">${esc(jCode)}</pre>
+        </div>
+        <div class="dl-grid">
+          <a class="btn btn-primary" href="${p1024}" download="${item.slug}-1024.png">Download PNG 1024px</a>
+          <a class="btn" href="${w512}" download="${item.slug}-512.webp">WebP 512px</a>
+          <a class="btn" href="${w256}" download="${item.slug}-256.webp">WebP 256px</a>
+          <a class="btn" href="${p512}" download="${item.slug}-512.png">PNG 512px</a>
+          <a class="btn" href="${p256}" download="${item.slug}-256.png">PNG 256px</a>
+        </div>
+      `;
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").classList.remove("open");
+    }
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      state.query = e.target.value;
+      renderGrid();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
+        e.preventDefault();
+        document.getElementById("searchInput").focus();
+      } else if (e.key === "Escape") {
+        closeModal();
+      }
+    });
+
+    // Hydrate exact file sizes from manifest.json when served over HTTP(S)
+    fetch("manifest.json")
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (data && Array.isArray(data.icons)) {
+          state.icons = data.icons;
+          if (Array.isArray(data.categories)) state.categories = data.categories;
+          renderCategories();
+          renderGrid();
+        }
+      })
+      .catch(() => {});
+
+    renderCategories();
+    renderGrid();
+  </script>
+</body>
+</html>

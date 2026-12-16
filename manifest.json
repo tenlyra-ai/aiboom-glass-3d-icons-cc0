@@ -1,0 +1,1665 @@
+{
+  "pack_id": "aiboom-glass-3d-icons-cc0",
+  "version": "1.0.0",
+  "title": "30 2K Glassmorphism & Bento 3D UI Icons",
+  "license": "CC0-1.0",
+  "generator": "aiboom.ai (nano_banana_3, 2K 1:1)",
+  "total_icons": 30,
+  "total_files": 150,
+  "formats": [
+    "png-1024",
+    "png-512",
+    "png-256",
+    "webp-512",
+    "webp-256"
+  ],
+  "categories": [
+    {
+      "id": "01_AI_And_Creative",
+      "label": "AI & Creative",
+      "description": "Generative AI, media workflows, audio synthesis, and creative studio tools."
+    },
+    {
+      "id": "02_Cloud_And_Dev",
+      "label": "Cloud & Dev",
+      "description": "Cloud infrastructure, code editors, terminals, APIs, databases, and shipping."
+    },
+    {
+      "id": "03_Security_And_Auth",
+      "label": "Security & Auth",
+      "description": "Authentication, encryption, biometrics, access passes, and trust badges."
+    },
+    {
+      "id": "04_Finance_And_Growth",
+      "label": "Finance & Growth",
+      "description": "Payments, SaaS analytics, billing tokens, wallets, milestones, and targets."
+    },
+    {
+      "id": "05_Communication_And_UI",
+      "label": "Communication & UI",
+      "description": "Messaging, notifications, scheduling, system settings, and global networks."
+    }
+  ],
+  "icons": [
+    {
+      "index": 1,
+      "category": "01_AI_And_Creative",
+      "category_label": "AI & Creative",
+      "slug": "ai_sparkle_star",
+      "name": "AI Sparkle Star",
+      "job_id": "g_9a626fcf73e6a4ea7c657b98",
+      "tags": [
+        "ai",
+        "magic",
+        "sparkle",
+        "generate",
+        "copilot"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 14.68,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/01_AI_And_Creative/ai_sparkle_star.png",
+          "size": 1024,
+          "bytes": 562230,
+          "kb": 549.1
+        },
+        "png-512": {
+          "path": "icons/png-512/01_AI_And_Creative/ai_sparkle_star.png",
+          "size": 512,
+          "bytes": 141686,
+          "kb": 138.4
+        },
+        "png-256": {
+          "path": "icons/png-256/01_AI_And_Creative/ai_sparkle_star.png",
+          "size": 256,
+          "bytes": 42131,
+          "kb": 41.1
+        },
+        "webp-512": {
+          "path": "icons/webp-512/01_AI_And_Creative/ai_sparkle_star.webp",
+          "size": 512,
+          "bytes": 28906,
+          "kb": 28.2
+        },
+        "webp-256": {
+          "path": "icons/webp-256/01_AI_And_Creative/ai_sparkle_star.webp",
+          "size": 256,
+          "bytes": 13356,
+          "kb": 13.0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "category": "01_AI_And_Creative",
+      "category_label": "AI & Creative",
+      "slug": "video_play_prism",
+      "name": "Video Play Prism",
+      "job_id": "g_742272d62747970da84c33b7",
+      "tags": [
+        "video",
+        "play",
+        "media",
+        "stream",
+        "demo"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 28.32,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/01_AI_And_Creative/video_play_prism.png",
+          "size": 1024,
+          "bytes": 1035238,
+          "kb": 1011.0
+        },
+        "png-512": {
+          "path": "icons/png-512/01_AI_And_Creative/video_play_prism.png",
+          "size": 512,
+          "bytes": 235802,
+          "kb": 230.3
+        },
+        "png-256": {
+          "path": "icons/png-256/01_AI_And_Creative/video_play_prism.png",
+          "size": 256,
+          "bytes": 59691,
+          "kb": 58.3
+        },
+        "webp-512": {
+          "path": "icons/webp-512/01_AI_And_Creative/video_play_prism.webp",
+          "size": 512,
+          "bytes": 23462,
+          "kb": 22.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/01_AI_And_Creative/video_play_prism.webp",
+          "size": 256,
+          "bytes": 10302,
+          "kb": 10.1
+        }
+      }
+    },
+    {
+      "index": 3,
+      "category": "01_AI_And_Creative",
+      "category_label": "AI & Creative",
+      "slug": "magic_wand",
+      "name": "Magic Wand",
+      "job_id": "g_4402f27d61f48b3773a41033",
+      "tags": [
+        "magic",
+        "wand",
+        "autofill",
+        "enhance",
+        "ai"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 7.19,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/01_AI_And_Creative/magic_wand.png",
+          "size": 1024,
+          "bytes": 317095,
+          "kb": 309.7
+        },
+        "png-512": {
+          "path": "icons/png-512/01_AI_And_Creative/magic_wand.png",
+          "size": 512,
+          "bytes": 93292,
+          "kb": 91.1
+        },
+        "png-256": {
+          "path": "icons/png-256/01_AI_And_Creative/magic_wand.png",
+          "size": 256,
+          "bytes": 29473,
+          "kb": 28.8
+        },
+        "webp-512": {
+          "path": "icons/webp-512/01_AI_And_Creative/magic_wand.webp",
+          "size": 512,
+          "bytes": 24648,
+          "kb": 24.1
+        },
+        "webp-256": {
+          "path": "icons/webp-256/01_AI_And_Creative/magic_wand.webp",
+          "size": 256,
+          "bytes": 11198,
+          "kb": 10.9
+        }
+      }
+    },
+    {
+      "index": 4,
+      "category": "01_AI_And_Creative",
+      "category_label": "AI & Creative",
+      "slug": "audio_waveform_orb",
+      "name": "Audio Waveform Orb",
+      "job_id": "g_da2b5b51c3dc42d036d1542d",
+      "tags": [
+        "audio",
+        "voice",
+        "music",
+        "podcast",
+        "waveform"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 22.73,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/01_AI_And_Creative/audio_waveform_orb.png",
+          "size": 1024,
+          "bytes": 869777,
+          "kb": 849.4
+        },
+        "png-512": {
+          "path": "icons/png-512/01_AI_And_Creative/audio_waveform_orb.png",
+          "size": 512,
+          "bytes": 214522,
+          "kb": 209.5
+        },
+        "png-256": {
+          "path": "icons/png-256/01_AI_And_Creative/audio_waveform_orb.png",
+          "size": 256,
+          "bytes": 59082,
+          "kb": 57.7
+        },
+        "webp-512": {
+          "path": "icons/webp-512/01_AI_And_Creative/audio_waveform_orb.webp",
+          "size": 512,
+          "bytes": 28162,
+          "kb": 27.5
+        },
+        "webp-256": {
+          "path": "icons/webp-256/01_AI_And_Creative/audio_waveform_orb.webp",
+          "size": 256,
+          "bytes": 12542,
+          "kb": 12.2
+        }
+      }
+    },
+    {
+      "index": 5,
+      "category": "01_AI_And_Creative",
+      "category_label": "AI & Creative",
+      "slug": "image_palette_frame",
+      "name": "Image Palette Frame",
+      "job_id": "g_63795ecbec1f8c51b8296a5b",
+      "tags": [
+        "image",
+        "photo",
+        "gallery",
+        "design",
+        "canvas"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 26.77,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/01_AI_And_Creative/image_palette_frame.png",
+          "size": 1024,
+          "bytes": 843518,
+          "kb": 823.7
+        },
+        "png-512": {
+          "path": "icons/png-512/01_AI_And_Creative/image_palette_frame.png",
+          "size": 512,
+          "bytes": 201820,
+          "kb": 197.1
+        },
+        "png-256": {
+          "path": "icons/png-256/01_AI_And_Creative/image_palette_frame.png",
+          "size": 256,
+          "bytes": 55753,
+          "kb": 54.4
+        },
+        "webp-512": {
+          "path": "icons/webp-512/01_AI_And_Creative/image_palette_frame.webp",
+          "size": 512,
+          "bytes": 29718,
+          "kb": 29.0
+        },
+        "webp-256": {
+          "path": "icons/webp-256/01_AI_And_Creative/image_palette_frame.webp",
+          "size": 256,
+          "bytes": 12806,
+          "kb": 12.5
+        }
+      }
+    },
+    {
+      "index": 6,
+      "category": "01_AI_And_Creative",
+      "category_label": "AI & Creative",
+      "slug": "robot_brain_cube",
+      "name": "Robot Brain Cube",
+      "job_id": "g_40d1da41703b7fad2ff0454d",
+      "tags": [
+        "ai",
+        "brain",
+        "model",
+        "llm",
+        "neural"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 21.99,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/01_AI_And_Creative/robot_brain_cube.png",
+          "size": 1024,
+          "bytes": 963140,
+          "kb": 940.6
+        },
+        "png-512": {
+          "path": "icons/png-512/01_AI_And_Creative/robot_brain_cube.png",
+          "size": 512,
+          "bytes": 253278,
+          "kb": 247.3
+        },
+        "png-256": {
+          "path": "icons/png-256/01_AI_And_Creative/robot_brain_cube.png",
+          "size": 256,
+          "bytes": 72452,
+          "kb": 70.8
+        },
+        "webp-512": {
+          "path": "icons/webp-512/01_AI_And_Creative/robot_brain_cube.webp",
+          "size": 512,
+          "bytes": 38630,
+          "kb": 37.7
+        },
+        "webp-256": {
+          "path": "icons/webp-256/01_AI_And_Creative/robot_brain_cube.webp",
+          "size": 256,
+          "bytes": 15738,
+          "kb": 15.4
+        }
+      }
+    },
+    {
+      "index": 7,
+      "category": "02_Cloud_And_Dev",
+      "category_label": "Cloud & Dev",
+      "slug": "cloud_upload_node",
+      "name": "Cloud Upload Node",
+      "job_id": "g_bbee66cd5cc96c4ac14b64d4",
+      "tags": [
+        "cloud",
+        "upload",
+        "deploy",
+        "storage",
+        "sync"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 25.38,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/02_Cloud_And_Dev/cloud_upload_node.png",
+          "size": 1024,
+          "bytes": 585697,
+          "kb": 572.0
+        },
+        "png-512": {
+          "path": "icons/png-512/02_Cloud_And_Dev/cloud_upload_node.png",
+          "size": 512,
+          "bytes": 141782,
+          "kb": 138.5
+        },
+        "png-256": {
+          "path": "icons/png-256/02_Cloud_And_Dev/cloud_upload_node.png",
+          "size": 256,
+          "bytes": 39857,
+          "kb": 38.9
+        },
+        "webp-512": {
+          "path": "icons/webp-512/02_Cloud_And_Dev/cloud_upload_node.webp",
+          "size": 512,
+          "bytes": 22058,
+          "kb": 21.5
+        },
+        "webp-256": {
+          "path": "icons/webp-256/02_Cloud_And_Dev/cloud_upload_node.webp",
+          "size": 256,
+          "bytes": 9644,
+          "kb": 9.4
+        }
+      }
+    },
+    {
+      "index": 8,
+      "category": "02_Cloud_And_Dev",
+      "category_label": "Cloud & Dev",
+      "slug": "code_brackets_prism",
+      "name": "Code Brackets Prism",
+      "job_id": "g_bd6bf48eec8a7e298eac9377",
+      "tags": [
+        "code",
+        "dev",
+        "sdk",
+        "html",
+        "react"
+      ],
+      "bg_rgb": [
+        254.0,
+        255.0,
+        254.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 14.28,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/02_Cloud_And_Dev/code_brackets_prism.png",
+          "size": 1024,
+          "bytes": 411084,
+          "kb": 401.4
+        },
+        "png-512": {
+          "path": "icons/png-512/02_Cloud_And_Dev/code_brackets_prism.png",
+          "size": 512,
+          "bytes": 118087,
+          "kb": 115.3
+        },
+        "png-256": {
+          "path": "icons/png-256/02_Cloud_And_Dev/code_brackets_prism.png",
+          "size": 256,
+          "bytes": 36082,
+          "kb": 35.2
+        },
+        "webp-512": {
+          "path": "icons/webp-512/02_Cloud_And_Dev/code_brackets_prism.webp",
+          "size": 512,
+          "bytes": 27588,
+          "kb": 26.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/02_Cloud_And_Dev/code_brackets_prism.webp",
+          "size": 256,
+          "bytes": 12714,
+          "kb": 12.4
+        }
+      }
+    },
+    {
+      "index": 9,
+      "category": "02_Cloud_And_Dev",
+      "category_label": "Cloud & Dev",
+      "slug": "terminal_window",
+      "name": "Terminal Window",
+      "job_id": "g_5e1307e9b6bdeff6ad756b6e",
+      "tags": [
+        "terminal",
+        "cli",
+        "console",
+        "shell",
+        "devtools"
+      ],
+      "bg_rgb": [
+        254.0,
+        255.0,
+        254.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 21.29,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/02_Cloud_And_Dev/terminal_window.png",
+          "size": 1024,
+          "bytes": 842776,
+          "kb": 823.0
+        },
+        "png-512": {
+          "path": "icons/png-512/02_Cloud_And_Dev/terminal_window.png",
+          "size": 512,
+          "bytes": 215071,
+          "kb": 210.0
+        },
+        "png-256": {
+          "path": "icons/png-256/02_Cloud_And_Dev/terminal_window.png",
+          "size": 256,
+          "bytes": 52162,
+          "kb": 50.9
+        },
+        "webp-512": {
+          "path": "icons/webp-512/02_Cloud_And_Dev/terminal_window.webp",
+          "size": 512,
+          "bytes": 18288,
+          "kb": 17.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/02_Cloud_And_Dev/terminal_window.webp",
+          "size": 256,
+          "bytes": 7682,
+          "kb": 7.5
+        }
+      }
+    },
+    {
+      "index": 10,
+      "category": "02_Cloud_And_Dev",
+      "category_label": "Cloud & Dev",
+      "slug": "api_plug_lightning",
+      "name": "API Plug Lightning",
+      "job_id": "g_02847ba9ef5a385d7bc98f5e",
+      "tags": [
+        "api",
+        "webhook",
+        "fast",
+        "realtime",
+        "lightning"
+      ],
+      "bg_rgb": [
+        254.0,
+        255.0,
+        254.0
+      ],
+      "holes_detected": 2,
+      "fg_coverage_pct": 18.64,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/02_Cloud_And_Dev/api_plug_lightning.png",
+          "size": 1024,
+          "bytes": 563911,
+          "kb": 550.7
+        },
+        "png-512": {
+          "path": "icons/png-512/02_Cloud_And_Dev/api_plug_lightning.png",
+          "size": 512,
+          "bytes": 159529,
+          "kb": 155.8
+        },
+        "png-256": {
+          "path": "icons/png-256/02_Cloud_And_Dev/api_plug_lightning.png",
+          "size": 256,
+          "bytes": 49347,
+          "kb": 48.2
+        },
+        "webp-512": {
+          "path": "icons/webp-512/02_Cloud_And_Dev/api_plug_lightning.webp",
+          "size": 512,
+          "bytes": 39820,
+          "kb": 38.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/02_Cloud_And_Dev/api_plug_lightning.webp",
+          "size": 256,
+          "bytes": 17416,
+          "kb": 17.0
+        }
+      }
+    },
+    {
+      "index": 11,
+      "category": "02_Cloud_And_Dev",
+      "category_label": "Cloud & Dev",
+      "slug": "database_cylinder_stack",
+      "name": "Database Cylinder Stack",
+      "job_id": "g_1a74b46e689e6ab77505ee36",
+      "tags": [
+        "database",
+        "sql",
+        "storage",
+        "postgres",
+        "data"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 27.72,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/02_Cloud_And_Dev/database_cylinder_stack.png",
+          "size": 1024,
+          "bytes": 929635,
+          "kb": 907.8
+        },
+        "png-512": {
+          "path": "icons/png-512/02_Cloud_And_Dev/database_cylinder_stack.png",
+          "size": 512,
+          "bytes": 226175,
+          "kb": 220.9
+        },
+        "png-256": {
+          "path": "icons/png-256/02_Cloud_And_Dev/database_cylinder_stack.png",
+          "size": 256,
+          "bytes": 63372,
+          "kb": 61.9
+        },
+        "webp-512": {
+          "path": "icons/webp-512/02_Cloud_And_Dev/database_cylinder_stack.webp",
+          "size": 512,
+          "bytes": 31904,
+          "kb": 31.2
+        },
+        "webp-256": {
+          "path": "icons/webp-256/02_Cloud_And_Dev/database_cylinder_stack.webp",
+          "size": 256,
+          "bytes": 13678,
+          "kb": 13.4
+        }
+      }
+    },
+    {
+      "index": 12,
+      "category": "02_Cloud_And_Dev",
+      "category_label": "Cloud & Dev",
+      "slug": "rocket_launch",
+      "name": "Rocket Launch",
+      "job_id": "g_a634bb68cc8601f332901790",
+      "tags": [
+        "rocket",
+        "launch",
+        "deploy",
+        "startup",
+        "ship"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 17.25,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/02_Cloud_And_Dev/rocket_launch.png",
+          "size": 1024,
+          "bytes": 643651,
+          "kb": 628.6
+        },
+        "png-512": {
+          "path": "icons/png-512/02_Cloud_And_Dev/rocket_launch.png",
+          "size": 512,
+          "bytes": 170943,
+          "kb": 166.9
+        },
+        "png-256": {
+          "path": "icons/png-256/02_Cloud_And_Dev/rocket_launch.png",
+          "size": 256,
+          "bytes": 50304,
+          "kb": 49.1
+        },
+        "webp-512": {
+          "path": "icons/webp-512/02_Cloud_And_Dev/rocket_launch.webp",
+          "size": 512,
+          "bytes": 32284,
+          "kb": 31.5
+        },
+        "webp-256": {
+          "path": "icons/webp-256/02_Cloud_And_Dev/rocket_launch.webp",
+          "size": 256,
+          "bytes": 13904,
+          "kb": 13.6
+        }
+      }
+    },
+    {
+      "index": 13,
+      "category": "03_Security_And_Auth",
+      "category_label": "Security & Auth",
+      "slug": "shield_checkmark",
+      "name": "Shield Checkmark",
+      "job_id": "g_5302099d2c79dc9f64ef2f1a",
+      "tags": [
+        "security",
+        "shield",
+        "protected",
+        "soc2",
+        "trust"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 23.32,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/03_Security_And_Auth/shield_checkmark.png",
+          "size": 1024,
+          "bytes": 804568,
+          "kb": 785.7
+        },
+        "png-512": {
+          "path": "icons/png-512/03_Security_And_Auth/shield_checkmark.png",
+          "size": 512,
+          "bytes": 203039,
+          "kb": 198.3
+        },
+        "png-256": {
+          "path": "icons/png-256/03_Security_And_Auth/shield_checkmark.png",
+          "size": 256,
+          "bytes": 56688,
+          "kb": 55.4
+        },
+        "webp-512": {
+          "path": "icons/webp-512/03_Security_And_Auth/shield_checkmark.webp",
+          "size": 512,
+          "bytes": 29560,
+          "kb": 28.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/03_Security_And_Auth/shield_checkmark.webp",
+          "size": 256,
+          "bytes": 13014,
+          "kb": 12.7
+        }
+      }
+    },
+    {
+      "index": 14,
+      "category": "03_Security_And_Auth",
+      "category_label": "Security & Auth",
+      "slug": "padlock_key",
+      "name": "Padlock Key",
+      "job_id": "g_b43b05218358f32a1b24bcae",
+      "tags": [
+        "lock",
+        "auth",
+        "privacy",
+        "encrypted",
+        "vault"
+      ],
+      "bg_rgb": [
+        254.0,
+        255.0,
+        254.0
+      ],
+      "holes_detected": 1,
+      "fg_coverage_pct": 18.18,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/03_Security_And_Auth/padlock_key.png",
+          "size": 1024,
+          "bytes": 590975,
+          "kb": 577.1
+        },
+        "png-512": {
+          "path": "icons/png-512/03_Security_And_Auth/padlock_key.png",
+          "size": 512,
+          "bytes": 154302,
+          "kb": 150.7
+        },
+        "png-256": {
+          "path": "icons/png-256/03_Security_And_Auth/padlock_key.png",
+          "size": 256,
+          "bytes": 43162,
+          "kb": 42.2
+        },
+        "webp-512": {
+          "path": "icons/webp-512/03_Security_And_Auth/padlock_key.webp",
+          "size": 512,
+          "bytes": 25506,
+          "kb": 24.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/03_Security_And_Auth/padlock_key.webp",
+          "size": 256,
+          "bytes": 10886,
+          "kb": 10.6
+        }
+      }
+    },
+    {
+      "index": 15,
+      "category": "03_Security_And_Auth",
+      "category_label": "Security & Auth",
+      "slug": "fingerprint_biometric_disc",
+      "name": "Fingerprint Biometric Disc",
+      "job_id": "g_6c3be74d0ecf58de26f7417c",
+      "tags": [
+        "fingerprint",
+        "passkey",
+        "biometric",
+        "sso",
+        "identity"
+      ],
+      "bg_rgb": [
+        254.0,
+        255.0,
+        254.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 28.94,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/03_Security_And_Auth/fingerprint_biometric_disc.png",
+          "size": 1024,
+          "bytes": 978255,
+          "kb": 955.3
+        },
+        "png-512": {
+          "path": "icons/png-512/03_Security_And_Auth/fingerprint_biometric_disc.png",
+          "size": 512,
+          "bytes": 265370,
+          "kb": 259.2
+        },
+        "png-256": {
+          "path": "icons/png-256/03_Security_And_Auth/fingerprint_biometric_disc.png",
+          "size": 256,
+          "bytes": 74875,
+          "kb": 73.1
+        },
+        "webp-512": {
+          "path": "icons/webp-512/03_Security_And_Auth/fingerprint_biometric_disc.webp",
+          "size": 512,
+          "bytes": 40196,
+          "kb": 39.3
+        },
+        "webp-256": {
+          "path": "icons/webp-256/03_Security_And_Auth/fingerprint_biometric_disc.webp",
+          "size": 256,
+          "bytes": 16920,
+          "kb": 16.5
+        }
+      }
+    },
+    {
+      "index": 16,
+      "category": "03_Security_And_Auth",
+      "category_label": "Security & Auth",
+      "slug": "keycard_pass",
+      "name": "Keycard Pass",
+      "job_id": "g_388893d566c71e029ba729c5",
+      "tags": [
+        "keycard",
+        "access",
+        "token",
+        "rbac",
+        "badge"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 22.01,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/03_Security_And_Auth/keycard_pass.png",
+          "size": 1024,
+          "bytes": 684295,
+          "kb": 668.3
+        },
+        "png-512": {
+          "path": "icons/png-512/03_Security_And_Auth/keycard_pass.png",
+          "size": 512,
+          "bytes": 159214,
+          "kb": 155.5
+        },
+        "png-256": {
+          "path": "icons/png-256/03_Security_And_Auth/keycard_pass.png",
+          "size": 256,
+          "bytes": 43358,
+          "kb": 42.3
+        },
+        "webp-512": {
+          "path": "icons/webp-512/03_Security_And_Auth/keycard_pass.webp",
+          "size": 512,
+          "bytes": 25114,
+          "kb": 24.5
+        },
+        "webp-256": {
+          "path": "icons/webp-256/03_Security_And_Auth/keycard_pass.webp",
+          "size": 256,
+          "bytes": 10934,
+          "kb": 10.7
+        }
+      }
+    },
+    {
+      "index": 17,
+      "category": "03_Security_And_Auth",
+      "category_label": "Security & Auth",
+      "slug": "radar_eye_scan",
+      "name": "Radar Eye Scan",
+      "job_id": "g_e9e95355bb461cfba7d243ac",
+      "tags": [
+        "monitor",
+        "scan",
+        "observability",
+        "audit",
+        "vision"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 2,
+      "fg_coverage_pct": 25.15,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/03_Security_And_Auth/radar_eye_scan.png",
+          "size": 1024,
+          "bytes": 567419,
+          "kb": 554.1
+        },
+        "png-512": {
+          "path": "icons/png-512/03_Security_And_Auth/radar_eye_scan.png",
+          "size": 512,
+          "bytes": 160438,
+          "kb": 156.7
+        },
+        "png-256": {
+          "path": "icons/png-256/03_Security_And_Auth/radar_eye_scan.png",
+          "size": 256,
+          "bytes": 48548,
+          "kb": 47.4
+        },
+        "webp-512": {
+          "path": "icons/webp-512/03_Security_And_Auth/radar_eye_scan.webp",
+          "size": 512,
+          "bytes": 36258,
+          "kb": 35.4
+        },
+        "webp-256": {
+          "path": "icons/webp-256/03_Security_And_Auth/radar_eye_scan.webp",
+          "size": 256,
+          "bytes": 15076,
+          "kb": 14.7
+        }
+      }
+    },
+    {
+      "index": 18,
+      "category": "03_Security_And_Auth",
+      "category_label": "Security & Auth",
+      "slug": "verified_badge_star",
+      "name": "Verified Badge Star",
+      "job_id": "g_451b08ef8706532faadfd9da",
+      "tags": [
+        "verified",
+        "badge",
+        "approved",
+        "compliance",
+        "pro"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 24.27,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/03_Security_And_Auth/verified_badge_star.png",
+          "size": 1024,
+          "bytes": 882081,
+          "kb": 861.4
+        },
+        "png-512": {
+          "path": "icons/png-512/03_Security_And_Auth/verified_badge_star.png",
+          "size": 512,
+          "bytes": 220924,
+          "kb": 215.7
+        },
+        "png-256": {
+          "path": "icons/png-256/03_Security_And_Auth/verified_badge_star.png",
+          "size": 256,
+          "bytes": 62151,
+          "kb": 60.7
+        },
+        "webp-512": {
+          "path": "icons/webp-512/03_Security_And_Auth/verified_badge_star.webp",
+          "size": 512,
+          "bytes": 31674,
+          "kb": 30.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/03_Security_And_Auth/verified_badge_star.webp",
+          "size": 256,
+          "bytes": 14392,
+          "kb": 14.1
+        }
+      }
+    },
+    {
+      "index": 19,
+      "category": "04_Finance_And_Growth",
+      "category_label": "Finance & Growth",
+      "slug": "credit_card_glass",
+      "name": "Credit Card Glass",
+      "job_id": "g_41b48b7ddaf2df32a3a10227",
+      "tags": [
+        "billing",
+        "payment",
+        "stripe",
+        "checkout",
+        "card"
+      ],
+      "bg_rgb": [
+        254.0,
+        255.0,
+        254.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 26.31,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/04_Finance_And_Growth/credit_card_glass.png",
+          "size": 1024,
+          "bytes": 634525,
+          "kb": 619.7
+        },
+        "png-512": {
+          "path": "icons/png-512/04_Finance_And_Growth/credit_card_glass.png",
+          "size": 512,
+          "bytes": 163253,
+          "kb": 159.4
+        },
+        "png-256": {
+          "path": "icons/png-256/04_Finance_And_Growth/credit_card_glass.png",
+          "size": 256,
+          "bytes": 45658,
+          "kb": 44.6
+        },
+        "webp-512": {
+          "path": "icons/webp-512/04_Finance_And_Growth/credit_card_glass.webp",
+          "size": 512,
+          "bytes": 26550,
+          "kb": 25.9
+        },
+        "webp-256": {
+          "path": "icons/webp-256/04_Finance_And_Growth/credit_card_glass.webp",
+          "size": 256,
+          "bytes": 11464,
+          "kb": 11.2
+        }
+      }
+    },
+    {
+      "index": 20,
+      "category": "04_Finance_And_Growth",
+      "category_label": "Finance & Growth",
+      "slug": "growth_bar_chart_arrow",
+      "name": "Growth Bar Chart Arrow",
+      "job_id": "g_9279df7c9a56289458bf3be6",
+      "tags": [
+        "analytics",
+        "growth",
+        "revenue",
+        "metrics",
+        "chart"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 19.87,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/04_Finance_And_Growth/growth_bar_chart_arrow.png",
+          "size": 1024,
+          "bytes": 694179,
+          "kb": 677.9
+        },
+        "png-512": {
+          "path": "icons/png-512/04_Finance_And_Growth/growth_bar_chart_arrow.png",
+          "size": 512,
+          "bytes": 174827,
+          "kb": 170.7
+        },
+        "png-256": {
+          "path": "icons/png-256/04_Finance_And_Growth/growth_bar_chart_arrow.png",
+          "size": 256,
+          "bytes": 50198,
+          "kb": 49.0
+        },
+        "webp-512": {
+          "path": "icons/webp-512/04_Finance_And_Growth/growth_bar_chart_arrow.webp",
+          "size": 512,
+          "bytes": 31578,
+          "kb": 30.8
+        },
+        "webp-256": {
+          "path": "icons/webp-256/04_Finance_And_Growth/growth_bar_chart_arrow.webp",
+          "size": 256,
+          "bytes": 14270,
+          "kb": 13.9
+        }
+      }
+    },
+    {
+      "index": 21,
+      "category": "04_Finance_And_Growth",
+      "category_label": "Finance & Growth",
+      "slug": "coin_stack_gem",
+      "name": "Coin Stack Gem",
+      "job_id": "g_188deb6ce2e215bb0630b350",
+      "tags": [
+        "credits",
+        "pricing",
+        "tokens",
+        "rewards",
+        "value"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 26.74,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/04_Finance_And_Growth/coin_stack_gem.png",
+          "size": 1024,
+          "bytes": 709590,
+          "kb": 693.0
+        },
+        "png-512": {
+          "path": "icons/png-512/04_Finance_And_Growth/coin_stack_gem.png",
+          "size": 512,
+          "bytes": 184418,
+          "kb": 180.1
+        },
+        "png-256": {
+          "path": "icons/png-256/04_Finance_And_Growth/coin_stack_gem.png",
+          "size": 256,
+          "bytes": 53646,
+          "kb": 52.4
+        },
+        "webp-512": {
+          "path": "icons/webp-512/04_Finance_And_Growth/coin_stack_gem.webp",
+          "size": 512,
+          "bytes": 33320,
+          "kb": 32.5
+        },
+        "webp-256": {
+          "path": "icons/webp-256/04_Finance_And_Growth/coin_stack_gem.webp",
+          "size": 256,
+          "bytes": 14016,
+          "kb": 13.7
+        }
+      }
+    },
+    {
+      "index": 22,
+      "category": "04_Finance_And_Growth",
+      "category_label": "Finance & Growth",
+      "slug": "wallet_vault",
+      "name": "Wallet Vault",
+      "job_id": "g_63c8a5bf1a607aa0ffce2e99",
+      "tags": [
+        "wallet",
+        "payout",
+        "treasury",
+        "fintech",
+        "balance"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 24.31,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/04_Finance_And_Growth/wallet_vault.png",
+          "size": 1024,
+          "bytes": 955230,
+          "kb": 932.8
+        },
+        "png-512": {
+          "path": "icons/png-512/04_Finance_And_Growth/wallet_vault.png",
+          "size": 512,
+          "bytes": 229208,
+          "kb": 223.8
+        },
+        "png-256": {
+          "path": "icons/png-256/04_Finance_And_Growth/wallet_vault.png",
+          "size": 256,
+          "bytes": 61175,
+          "kb": 59.7
+        },
+        "webp-512": {
+          "path": "icons/webp-512/04_Finance_And_Growth/wallet_vault.webp",
+          "size": 512,
+          "bytes": 30784,
+          "kb": 30.1
+        },
+        "webp-256": {
+          "path": "icons/webp-256/04_Finance_And_Growth/wallet_vault.webp",
+          "size": 256,
+          "bytes": 13498,
+          "kb": 13.2
+        }
+      }
+    },
+    {
+      "index": 23,
+      "category": "04_Finance_And_Growth",
+      "category_label": "Finance & Growth",
+      "slug": "trophy_cup",
+      "name": "Trophy Cup",
+      "job_id": "g_9e68843eab99ac65bc1bfa14",
+      "tags": [
+        "award",
+        "milestone",
+        "leaderboard",
+        "winner",
+        "enterprise"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 2,
+      "fg_coverage_pct": 18.85,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/04_Finance_And_Growth/trophy_cup.png",
+          "size": 1024,
+          "bytes": 726164,
+          "kb": 709.1
+        },
+        "png-512": {
+          "path": "icons/png-512/04_Finance_And_Growth/trophy_cup.png",
+          "size": 512,
+          "bytes": 185801,
+          "kb": 181.4
+        },
+        "png-256": {
+          "path": "icons/png-256/04_Finance_And_Growth/trophy_cup.png",
+          "size": 256,
+          "bytes": 53782,
+          "kb": 52.5
+        },
+        "webp-512": {
+          "path": "icons/webp-512/04_Finance_And_Growth/trophy_cup.webp",
+          "size": 512,
+          "bytes": 40572,
+          "kb": 39.6
+        },
+        "webp-256": {
+          "path": "icons/webp-256/04_Finance_And_Growth/trophy_cup.webp",
+          "size": 256,
+          "bytes": 17318,
+          "kb": 16.9
+        }
+      }
+    },
+    {
+      "index": 24,
+      "category": "04_Finance_And_Growth",
+      "category_label": "Finance & Growth",
+      "slug": "target_bullseye",
+      "name": "Target Bullseye",
+      "job_id": "g_aad7e6338e9141fd201164c1",
+      "tags": [
+        "goal",
+        "conversion",
+        "precision",
+        "okr",
+        "target"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 2,
+      "fg_coverage_pct": 20.84,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/04_Finance_And_Growth/target_bullseye.png",
+          "size": 1024,
+          "bytes": 862567,
+          "kb": 842.4
+        },
+        "png-512": {
+          "path": "icons/png-512/04_Finance_And_Growth/target_bullseye.png",
+          "size": 512,
+          "bytes": 235156,
+          "kb": 229.6
+        },
+        "png-256": {
+          "path": "icons/png-256/04_Finance_And_Growth/target_bullseye.png",
+          "size": 256,
+          "bytes": 71235,
+          "kb": 69.6
+        },
+        "webp-512": {
+          "path": "icons/webp-512/04_Finance_And_Growth/target_bullseye.webp",
+          "size": 512,
+          "bytes": 58976,
+          "kb": 57.6
+        },
+        "webp-256": {
+          "path": "icons/webp-256/04_Finance_And_Growth/target_bullseye.webp",
+          "size": 256,
+          "bytes": 25284,
+          "kb": 24.7
+        }
+      }
+    },
+    {
+      "index": 25,
+      "category": "05_Communication_And_UI",
+      "category_label": "Communication & UI",
+      "slug": "chat_bubble",
+      "name": "Chat Bubble",
+      "job_id": "g_5a8e464b769a03097494c90e",
+      "tags": [
+        "chat",
+        "support",
+        "messaging",
+        "assistant",
+        "comment"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 26.4,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/05_Communication_And_UI/chat_bubble.png",
+          "size": 1024,
+          "bytes": 791302,
+          "kb": 772.8
+        },
+        "png-512": {
+          "path": "icons/png-512/05_Communication_And_UI/chat_bubble.png",
+          "size": 512,
+          "bytes": 190870,
+          "kb": 186.4
+        },
+        "png-256": {
+          "path": "icons/png-256/05_Communication_And_UI/chat_bubble.png",
+          "size": 256,
+          "bytes": 52472,
+          "kb": 51.2
+        },
+        "webp-512": {
+          "path": "icons/webp-512/05_Communication_And_UI/chat_bubble.webp",
+          "size": 512,
+          "bytes": 26860,
+          "kb": 26.2
+        },
+        "webp-256": {
+          "path": "icons/webp-256/05_Communication_And_UI/chat_bubble.webp",
+          "size": 256,
+          "bytes": 12306,
+          "kb": 12.0
+        }
+      }
+    },
+    {
+      "index": 26,
+      "category": "05_Communication_And_UI",
+      "category_label": "Communication & UI",
+      "slug": "paper_plane_send",
+      "name": "Paper Plane Send",
+      "job_id": "g_9877ac7878555123d21b1323",
+      "tags": [
+        "send",
+        "email",
+        "campaign",
+        "dispatch",
+        "share"
+      ],
+      "bg_rgb": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 16.89,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/05_Communication_And_UI/paper_plane_send.png",
+          "size": 1024,
+          "bytes": 516456,
+          "kb": 504.4
+        },
+        "png-512": {
+          "path": "icons/png-512/05_Communication_And_UI/paper_plane_send.png",
+          "size": 512,
+          "bytes": 132848,
+          "kb": 129.7
+        },
+        "png-256": {
+          "path": "icons/png-256/05_Communication_And_UI/paper_plane_send.png",
+          "size": 256,
+          "bytes": 39097,
+          "kb": 38.2
+        },
+        "webp-512": {
+          "path": "icons/webp-512/05_Communication_And_UI/paper_plane_send.webp",
+          "size": 512,
+          "bytes": 25762,
+          "kb": 25.2
+        },
+        "webp-256": {
+          "path": "icons/webp-256/05_Communication_And_UI/paper_plane_send.webp",
+          "size": 256,
+          "bytes": 11448,
+          "kb": 11.2
+        }
+      }
+    },
+    {
+      "index": 27,
+      "category": "05_Communication_And_UI",
+      "category_label": "Communication & UI",
+      "slug": "notification_bell",
+      "name": "Notification Bell",
+      "job_id": "g_d887fc5b344662739e18413c",
+      "tags": [
+        "alert",
+        "notification",
+        "bell",
+        "inbox",
+        "updates"
+      ],
+      "bg_rgb": [
+        254.0,
+        255.0,
+        254.0
+      ],
+      "holes_detected": 0,
+      "fg_coverage_pct": 15.6,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/05_Communication_And_UI/notification_bell.png",
+          "size": 1024,
+          "bytes": 736375,
+          "kb": 719.1
+        },
+        "png-512": {
+          "path": "icons/png-512/05_Communication_And_UI/notification_bell.png",
+          "size": 512,
+          "bytes": 198295,
+          "kb": 193.6
+        },
+        "png-256": {
+          "path": "icons/png-256/05_Communication_And_UI/notification_bell.png",
+          "size": 256,
+          "bytes": 55995,
+          "kb": 54.7
+        },
+        "webp-512": {
+          "path": "icons/webp-512/05_Communication_And_UI/notification_bell.webp",
+          "size": 512,
+          "bytes": 28870,
+          "kb": 28.2
+        },
+        "webp-256": {
+          "path": "icons/webp-256/05_Communication_And_UI/notification_bell.webp",
+          "size": 256,
+          "bytes": 13222,
+          "kb": 12.9
+        }
+      }
+    },
+    {
+      "index": 28,
+      "category": "05_Communication_And_UI",
+      "category_label": "Communication & UI",
+      "slug": "calendar_grid",
+      "name": "Calendar Grid",
+      "job_id": "g_fa201148f84f18bdc7ad9f3d",
+      "tags": [
+        "calendar",
+        "schedule",
+        "booking",
+        "events",
+        "roadmap"
+      ],
+      "bg_rgb": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "holes_detected": 2,
+      "fg_coverage_pct": 33.68,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/05_Communication_And_UI/calendar_grid.png",
+          "size": 1024,
+          "bytes": 815620,
+          "kb": 796.5
+        },
+        "png-512": {
+          "path": "icons/png-512/05_Communication_And_UI/calendar_grid.png",
+          "size": 512,
+          "bytes": 206761,
+          "kb": 201.9
+        },
+        "png-256": {
+          "path": "icons/png-256/05_Communication_And_UI/calendar_grid.png",
+          "size": 256,
+          "bytes": 56795,
+          "kb": 55.5
+        },
+        "webp-512": {
+          "path": "icons/webp-512/05_Communication_And_UI/calendar_grid.webp",
+          "size": 512,
+          "bytes": 31202,
+          "kb": 30.5
+        },
+        "webp-256": {
+          "path": "icons/webp-256/05_Communication_And_UI/calendar_grid.webp",
+          "size": 256,
+          "bytes": 13176,
+          "kb": 12.9
+        }
+      }
+    },
+    {
+      "index": 29,
+      "category": "05_Communication_And_UI",
+      "category_label": "Communication & UI",
+      "slug": "gear_settings_cog",
+      "name": "Gear Settings Cog",
+      "job_id": "g_8fd8deda14d8eaca79936c0b",
+      "tags": [
+        "settings",
+        "config",
+        "preferences",
+        "automation",
+        "engine"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 1,
+      "fg_coverage_pct": 22.14,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/05_Communication_And_UI/gear_settings_cog.png",
+          "size": 1024,
+          "bytes": 738150,
+          "kb": 720.8
+        },
+        "png-512": {
+          "path": "icons/png-512/05_Communication_And_UI/gear_settings_cog.png",
+          "size": 512,
+          "bytes": 189921,
+          "kb": 185.5
+        },
+        "png-256": {
+          "path": "icons/png-256/05_Communication_And_UI/gear_settings_cog.png",
+          "size": 256,
+          "bytes": 54913,
+          "kb": 53.6
+        },
+        "webp-512": {
+          "path": "icons/webp-512/05_Communication_And_UI/gear_settings_cog.webp",
+          "size": 512,
+          "bytes": 34142,
+          "kb": 33.3
+        },
+        "webp-256": {
+          "path": "icons/webp-256/05_Communication_And_UI/gear_settings_cog.webp",
+          "size": 256,
+          "bytes": 15588,
+          "kb": 15.2
+        }
+      }
+    },
+    {
+      "index": 30,
+      "category": "05_Communication_And_UI",
+      "category_label": "Communication & UI",
+      "slug": "global_network_globe",
+      "name": "Global Network Globe",
+      "job_id": "g_183b09044fef111e6c79c96d",
+      "tags": [
+        "globe",
+        "cdn",
+        "edge",
+        "global",
+        "network"
+      ],
+      "bg_rgb": [
+        255.0,
+        254.0,
+        255.0
+      ],
+      "holes_detected": 20,
+      "fg_coverage_pct": 25.76,
+      "files": {
+        "png-1024": {
+          "path": "icons/png-1024/05_Communication_And_UI/global_network_globe.png",
+          "size": 1024,
+          "bytes": 997289,
+          "kb": 973.9
+        },
+        "png-512": {
+          "path": "icons/png-512/05_Communication_And_UI/global_network_globe.png",
+          "size": 512,
+          "bytes": 278133,
+          "kb": 271.6
+        },
+        "png-256": {
+          "path": "icons/png-256/05_Communication_And_UI/global_network_globe.png",
+          "size": 256,
+          "bytes": 83960,
+          "kb": 82.0
+        },
+        "webp-512": {
+          "path": "icons/webp-512/05_Communication_And_UI/global_network_globe.webp",
+          "size": 512,
+          "bytes": 71100,
+          "kb": 69.4
+        },
+        "webp-256": {
+          "path": "icons/webp-256/05_Communication_And_UI/global_network_globe.webp",
+          "size": 256,
+          "bytes": 27798,
+          "kb": 27.1
+        }
+      }
+    }
+  ]
+}

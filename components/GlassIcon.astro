@@ -1,0 +1,47 @@
+---
+export interface Props {
+  category:
+    | '01_AI_And_Creative'
+    | '02_Cloud_And_Dev'
+    | '03_Security_And_Auth'
+    | '04_Finance_And_Growth'
+    | '05_Communication_And_UI';
+  slug: string;
+  alt?: string;
+  size?: number;
+  baseUrl?: string;
+  tier?: '256' | '512';
+  class?: string;
+  priority?: boolean;
+}
+
+const {
+  category,
+  slug,
+  alt = '',
+  size = 64,
+  baseUrl = '/icons',
+  tier = '512',
+  class: className = '',
+  priority = false,
+} = Astro.props;
+
+const root = baseUrl.replace(/\/$/, '');
+const webpSrc = `${root}/webp-${tier}/${category}/${slug}.webp`;
+const pngSrc = `${root}/png-${tier}/${category}/${slug}.png`;
+---
+
+<picture class="inline-flex shrink-0 select-none">
+  <source srcset={webpSrc} type="image/webp" />
+  <img
+    src={pngSrc}
+    alt={alt}
+    width={size}
+    height={size}
+    loading={priority ? 'eager' : 'lazy'}
+    decoding="async"
+    draggable="false"
+    aria-hidden={alt === '' ? 'true' : undefined}
+    class:list={['object-contain drop-shadow-[0_12px_24px_rgba(56,189,248,0.18)]', className]}
+  />
+</picture>

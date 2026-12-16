@@ -1,0 +1,49 @@
+{
+  "pack_id": "aiboom-glass-3d-icons-cc0",
+  "version": "1.0.0",
+  "model": "nano_banana_3",
+  "source_resolution": "2048x2048",
+  "icons_generated": 30,
+  "total_exported_files": 150,
+  "credits_spent": 600,
+  "usd_spent": 2.55,
+  "budget_cap_usd": 2.8,
+  "total_icons_mb": 29.54,
+  "format_stats": {
+    "png-1024": {
+      "count": 30,
+      "total_mb": 21.22,
+      "avg_kb": 724.4,
+      "min_kb": 309.7,
+      "max_kb": 1011.0
+    },
+    "png-512": {
+      "count": 30,
+      "total_mb": 5.44,
+      "avg_kb": 185.7,
+      "min_kb": 91.1,
+      "max_kb": 271.6
+    },
+    "png-256": {
+      "count": 30,
+      "total_mb": 1.54,
+      "avg_kb": 52.7,
+      "min_kb": 28.8,
+      "max_kb": 82.0
+    },
+    "webp-512": {
+      "count": 30,
+      "total_mb": 0.93,
+      "avg_kb": 31.7,
+      "min_kb": 17.9,
+      "max_kb": 69.4
+    },
+    "webp-256": {
+      "count": 30,
+      "total_mb": 0.4,
+      "avg_kb": 13.7,
+      "min_kb": 7.5,
+      "max_kb": 27.1
+    }
+  }
+}
